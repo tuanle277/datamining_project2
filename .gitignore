@@ -1,0 +1,16 @@
+*.html
+*.png
+*.log
+*.pyc
+__pycache__/
+.env
+.DS_Store
+node_modules/
+dist/
+build/
+*.sqlite3
+*.db
+*.lock
+.vscode/
+.idea/
+*.swp
